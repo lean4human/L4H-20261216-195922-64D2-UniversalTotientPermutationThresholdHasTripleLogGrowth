@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-195922-64D2-UniversalTotientPermutationThresholdHasTripleLogGrowth",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fb53e4669d73fb82426d4b0003cdcfbaf5162e04111bd577cfc2429abb531c85",
+      "source": {
+        "revision": "3175be5e488c62ceba72bca2edc5d1f39ed224cc",
+        "path": "README.md",
+        "sha256": "c81576389d69549b0a0727ca0ac82142e59122ec75b0e93518fb7d9d1dc09da8",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham"
+        ],
+        "locator": "Section 9, printed p. 82 (PDF p. 78), the paragraph on orderings of consecutive totients immediately before the definition of the totient counting function. The proposed asymptotic threshold immediately before the parenthetical bounded error.",
+        "prior_credit": "Erdős and Graham proposed the positive triple-logarithmic scale. Theorem 1.5 of Pollack, Pomerance, and Treviño rules out the conjecture through its upper bound for nonincreasing consecutive totients."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $c>0$ such that\n$$\nF(n)=c\\log\\log\\log n+o(\\log\\log\\log n)\\qquad(n\\to\\infty)?\n$$\nEquivalently, $F(n)/(\\log\\log\\log n)$ tends to $c$.",
+          "title": "Triple-logarithmic growth of the universal totient permutation threshold (Erdős Problem 415)",
+          "value": "The threshold measures how many positions can be prescribed in every strict relative order below the same cutoff."
+        },
+        "zh": {
+          "statement": "是否存在实数常数 $c>0$，使得\n$$\nF(n)=c\\log\\log\\log n+o(\\log\\log\\log n)\\qquad(n\\to\\infty)?\n$$\n等价地，$F(n)/(\\log\\log\\log n)$ 趋于 $c$。",
+          "title": "连续欧拉函数值全排列阈值的三重对数增长（埃尔德什第 415 题）",
+          "value": "该阈值刻画在同一截点下能够实现每一种严格相对次序的最大长度。"
+        }
+      }
+    }
+  }
 }
